@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-#define MAX 10000
+#define MAX 20000
 
 double A[MAX][MAX], x[MAX], y[MAX];
 
@@ -34,8 +34,6 @@ int main()
     clock_t end1 = clock();
     double time1 = (double)(end1 - start1) / CLOCKS_PER_SEC;
 
-    printf("Tiempo primer par de bucles: %f seg\n", time1);
-
     // ================================
     // Segundo par de bucles
     // ================================
@@ -51,7 +49,7 @@ int main()
     clock_t end2 = clock();
     double time2 = (double)(end2 - start2) / CLOCKS_PER_SEC;
 
-    printf("Tiempo segundo par de bucles: %f seg\n", time2);
+    printf("%d,%f,%f\n", MAX, time1, time2);
 
     return 0;
 }

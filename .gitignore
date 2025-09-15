@@ -1,0 +1,25 @@
+# Ignorar archivos ejecutables (Linux y Windows)
+*.out
+*.exe
+*.bin
+*.elf
+
+# Ignorar imágenes
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Ignorar archivos CSV
+*.csv
+
+# Ignorar archivos de salida de callgrind
+callgrind.out.*
+
+# Ignorar ejecutables sin extensión (comunes en proyectos C)
+bucles
+bloques
+matrices

@@ -68,7 +68,7 @@ int main()
     }
     clock_t end_block = clock();
     double time_block = (double)(end_block - start_block) / CLOCKS_PER_SEC;
-    printf("Tiempo multiplicacion por bloques: %f seg\n", time_block);
+    printf("%d,%f,%f\n", N, time_classic, time_block);
 
     return 0;
 }
